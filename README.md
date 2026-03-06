@@ -3,10 +3,6 @@
 <!-- Animated Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Muhammad%20Ilyas&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=AI%20Engineer%20%7C%20MERN%20Stack%20Developer%20%7C%20LLM%20Builder&descAlignY=55&descSize=18" />
 
-<!-- Typing Animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=🤖+Building+Intelligent+AI+Systems;🔗+LangChain+%7C+LangGraph+%7C+RAG+Pipelines;🧠+Deep+Learning+%7C+NLP+%7C+LLMs;🌐+Full-Stack+AI+Apps+with+MERN;🦙+Ollama+%7C+LLaMA+%7C+Local+LLM+Enthusiast;⚡+Turning+Data+into+Decisions" alt="Typing SVG" />
-</a>
 
 <br/>
 
