@@ -1,6 +1,6 @@
 ## Hi, I'm Muhammad Ilyas 👋
 
-**AI Engineer** building LLM systems that run in production: structured extraction, RAG, and agentic workflows, served through **Python / FastAPI** on **Docker** and **AWS**.
+**AI Engineer** building LLM systems that run in production: structured extraction, RAG, agents that take real actions, and browser automation, served through **Python / FastAPI** on **Docker** and **AWS**.
 
 - 🧑‍💻 2 years at CognitoSoft (Lahore): Associate AI/ML Engineer → AI Solutions Engineer, taking client projects from requirements to deployed systems
 - 🎯 Looking for roles as **AI Engineer**, **Forward Deployed Engineer**, or **Python / FastAPI Backend Engineer**
@@ -11,22 +11,25 @@
 
 ### 🔧 Featured projects
 
-| Project | What it does | Stack |
+Every project ships with tests, CI, and an evaluation whose numbers are in its README, including what didn't work.
+
+| Project | What it does | Measured result |
 |---|---|---|
-| **[DocExtract API](https://github.com/Muhammad-Ilyas146/docextract)** | Invoice PDFs → validated JSON. LLM extraction with schema validation and self-correcting retries, business-rule checks that flag totals that don't add up, and a field-level accuracy evaluation. Tested, Dockerized, CI on every push. | FastAPI, Pydantic, PostgreSQL, Alembic, OpenAI-compatible LLMs, Docker, GitHub Actions |
-| **[Multi-Agent Research Orchestrator](https://github.com/Muhammad-Ilyas146/Multi-Agent-Research-Orchestrator-)** | LangGraph system where researcher, analyst, writer and critic agents collaborate to produce research reports. | LangGraph, LangChain, Python |
+| **[support-agent](https://github.com/Muhammad-Ilyas146/support-agent)** | Customer-support agent that files claims, issues refunds and reschedules deliveries through tools. Business rules and authorization enforced in code, human approval for large refunds, full audit trail. | 24/24 scenarios with code guardrails vs 16/24 with the prompt alone, which paid an unapproved $180 refund and leaked another customer's address |
+| **[portal-rpa](https://github.com/Muhammad-Ilyas146/portal-rpa)** | Playwright bot that files invoices into a supplier portal with no API, exactly once: check-before-submit, retries, re-login, pop-up handling, traces on failure. | 0 duplicates vs 15 for a naive script when the portal errors after saving; 32/32 filed on a "bad day" |
+| **[grounded-qa](https://github.com/Muhammad-Ilyas146/grounded-qa)** | RAG over company documents with citations and "I don't know" refusals. BM25, dense and hybrid retrieval compared on 49 hand-written questions. | 98% retrieval hit@3 (dense); 98% answer accuracy, all unanswerable questions refused |
+| **[DocExtract API](https://github.com/Muhammad-Ilyas146/docextract)** | Invoice PDFs → validated JSON. LLM extraction with schema validation and self-correcting retries, plus business-rule checks that flag totals that don't add up. | Field-level accuracy evaluation; feeds portal-rpa |
+
+<sub>Stack across these: FastAPI · Pydantic · Playwright · OpenAI / Gemini APIs (tool calling, JSON output) · fastembed · PostgreSQL · SQLite · Docker · GitHub Actions</sub>
+
+Also: **[Multi-Agent Research Orchestrator](https://github.com/Muhammad-Ilyas146/Multi-Agent-Research-Orchestrator-)** (LangGraph researcher / analyst / writer / critic agents) and **[animgen](https://github.com/Muhammad-Ilyas146/animgen)** (storyboard-to-animation with Stable Diffusion).
 
 ---
 
 ### 🧰 Tech I work with
 
-- **LLMs & AI:** LangGraph · LangChain · RAG · Qdrant / FAISS / Chroma · Hugging Face · LoRA/QLoRA fine-tuning · vLLM · Ollama · OpenAI / Gemini APIs
-- **Backend:** Python · FastAPI · Pydantic · SQLAlchemy · PostgreSQL · REST · WebSockets · JWT/OAuth
-- **ML & CV:** PyTorch · scikit-learn · YOLO · OpenCV · ONNX Runtime
-- **Infra:** Docker · AWS (incl. Bedrock) · GitHub Actions · Linux
-
----
-
-### 🌱 Currently building
-
-A RAG assistant with a published evaluation (retrieval hit rate, answer accuracy, latency and cost per query), the next project in this portfolio.
+**LLMs & AI:** LangGraph · LangChain · RAG · tool-calling agents · LLM evaluation · Qdrant / FAISS / Chroma · Hugging Face · LoRA/QLoRA fine-tuning · vLLM · Ollama · OpenAI / Gemini APIs
+**Backend:** Python · FastAPI · Pydantic · SQLAlchemy · PostgreSQL · REST · WebSockets · JWT/OAuth
+**Automation:** Playwright · RPA for portals without APIs
+**ML & CV:** PyTorch · scikit-learn · YOLO · OpenCV · ONNX Runtime
+**Infra:** Docker · AWS (incl. Bedrock) · GitHub Actions · Linux
